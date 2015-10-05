@@ -2,7 +2,7 @@
 
 Here you will find project ideas, data resources, and links to tools, tutorials and projects that may be useful during the weekend.
 
-[The Schedule](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Schedule) for the two days is outlined here.
+[The Schedule](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Schedule) for the two days is outlined here.
 
 When you **form a team** someone should create a Project Page (using this [project template](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Example-Project)). Ask a volunteer to help if you aren't sure how to do this.
 
