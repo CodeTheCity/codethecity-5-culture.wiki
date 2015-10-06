@@ -6,7 +6,7 @@ If you feel strongly about one project, do some prep and research and come prepa
 
 Perhaps you have ideas and suggestions for other projects?  These could be for creative activity on the weekend itself. These could be around
 * Digital music - using hardware or software - maybe pulling in data as a source
-* Digital Art
+* Creating Art from social media posts
 * Data inspired poetry or prose
 * Contributing data sources to a broader creative community to work with 
 
