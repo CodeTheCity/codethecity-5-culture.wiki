@@ -2,7 +2,6 @@
 - [Documenting The Event](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Documenting-The-Event) 
  - [Sample project Template](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Example-Project)
 - [Project Ideas](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Project-Ideas)
-
  - [Sample idea](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Sample-Idea_)
  - [Aberdeen Festivals](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Aberdeen-Festivals)
  - [Cultural Itenerary](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Cultural-Itinerary)
