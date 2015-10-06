@@ -1,5 +1,6 @@
 - [Home](https://github.com/CodeTheCity/codethecity-5-culture/wiki)
 - [Documenting The Event](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Documenting-The-Event)
+ - [Space To Create](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Space-to-Create)
  - [Sample project Template](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Example-Project)
 - [Project Ideas](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Project-Ideas)
  - [Sample idea](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Sample-Idea_)
