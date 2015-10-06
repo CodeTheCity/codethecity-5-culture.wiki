@@ -8,4 +8,4 @@
  - [Space To Create](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Space-to-Create)
  - [SPECTRA Light festival](https://github.com/CodeTheCity/codethecity-5-culture/wiki/SPECTRA-2016-Aberdeen-Light-Festival)
 
-- [Schedule](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Schedule)
+- [Schedule for the weekend](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Schedule)
