@@ -1,7 +1,11 @@
-Projects for CodeTheCity Aberdeen are focused on improving access to services.
+Current Projects Ideas for CodeTheCity 5 - Culture  are focused on improving cultural services to citizens and creatives.
 
-Soon there is will be a  list of suggested project ideas on the right.
+There is a list of the project ideas suggested so far on the right.
 
-And if we get time we'll add a poll here so you can vote on ideas.
+If you feel strongly about one project, do some prep and research and come prepared to champion it on 24th October. Even if you don't feel you have the skills to deliver it, that's fine. Teams will form around the best-supported projects.
 
-If you feel strongly about one project, do some prep and research and come prepared to champion it on 21st June. Even if you don't feel you have the skills to deliver it, that's fine. Teams will form around the best-supported projects.
+Perhaps you have ideas and suggestions for other projects?  These could be for creative activity on the weekend itself. These could be around
+* Digital music - using hardware or software - maybe pulling in data as a source
+* Digital Art
+* Data inspired poetry or prose
+* Contributing data sources to a broader creative community to work with 
