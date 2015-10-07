@@ -4,7 +4,8 @@ Ian Watt writes:
 
 As far as I am aware there is no single, open data source of information on jazz musicians.
 
-Due to years of work by a Canadian acquaintance of mine I now have a 179-pge MS Word documents with about about 8000 jazz musicians details. 
+Due to years of work by a Canadian acquaintance of mine I now have an 179-pge MS Word document with about about 8000 jazz musicians details. 
+
 For each musician I have
 - Month and Day of birth
 - Year of birth
