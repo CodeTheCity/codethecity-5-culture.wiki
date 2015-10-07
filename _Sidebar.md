@@ -4,6 +4,7 @@
 - [Project Ideas](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Project-Ideas)
  - [Aberdeen Festivals](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Aberdeen-Festivals)
  - [Cultural Itenerary](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Cultural-Itinerary)
+ - [Jazz Musicians Database](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Jazz-Birthdays-Database)
  - [Space To Create](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Space-to-Create)
  - [SPECTRA Light festival](https://github.com/CodeTheCity/codethecity-5-culture/wiki/SPECTRA-2016-Aberdeen-Light-Festival)
 
