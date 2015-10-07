@@ -8,9 +8,10 @@ Due to years of work by a Canadian acquaintance of mine I now have a 179-pge MS 
 For each musician I have
 - Month and Day of birth
 - Year of birth
+- Possible alternative birth date
 - Names
 - Instruments played
-- Date of death
+- Date of death / alternative death date
 
 When he used Word he wasn't thinking about data formats.
 
@@ -33,3 +34,4 @@ It would be fun (in my view) to be able to ask the system
 #More
 Future enhancements could be to link the entries to a discography for each (http://www.jazzdisco.org/ ) to match dates with notable recording, to add non-jazz musicians to a separate category (just so long as there is no C&W category).
 
+Using it as open data store - and planning in an API from the start would mean that someone could build extra functionality onto it (e.g. a Twitter account that tweets which musicians were born on this date, notable anniversaries - eg on 6 Dec 1920 that it is Dave Brubeck's centenary).
