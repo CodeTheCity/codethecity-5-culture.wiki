@@ -14,10 +14,12 @@ As these are all in a word doc and the formatting, use of brackets, capitalisati
 #Opportunity
 I've had some success using Python in extracting some of the data and putting it into a structure but have some work to do yet.
 
-My aim is to get it all into a highly structured format in a DB then to create 2 things
+My aim is to 
 
-- an admin interface to update it
-- a query front end.
+- get it all into a highly structured format then,
+-  feed that into a Data Base, then to create 2 things
+ - an admin interface to update it
+ - a query front end.
 
 It would be fun (in my view) to be able to ask the system 
 - What was the average lifespan of someone who played alto saxophonist? 
