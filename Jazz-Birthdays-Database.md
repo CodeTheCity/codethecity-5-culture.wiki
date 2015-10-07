@@ -8,7 +8,8 @@ For each musician I have
 - Names
 - Instruments played
 - Date of death
-As these are all in a word doc and the formatting, use of brackets, capitalisation, date formats etc is inconsistent
+
+As these are all in a word doc and the formatting, use of brackets, capitalisation, date formats etc is inconsistent extracting meaning is a challenge for non-human readers.
 
 #Opportunity
 I've had some success using Python in extracting some of the data and putting it into a structure but have some work to do yet.
