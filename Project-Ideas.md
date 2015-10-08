@@ -1,6 +1,6 @@
-Current Projects Ideas for CodeTheCity 5 - Culture  are focused on improving cultural services to citizens and creatives.
+There is a list of the project ideas so far submitted for CodeTheCity 5 - Culture suggested so far on the right nav-bar of this page. 
 
-There is a list of the project ideas suggested so far on the right.
+Some of these are focused on improving cultural services to citizens and creatives; others suggest creative endeavours in their own right. 
 
 If you feel strongly about one project, do some prep and research and come prepared to champion it on 24th October. Even if you don't feel you have the skills to deliver it, that's fine. Teams will form around the best-supported projects.
 
