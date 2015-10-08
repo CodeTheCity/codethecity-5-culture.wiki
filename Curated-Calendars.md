@@ -1,5 +1,7 @@
 ###Note 
-This is a carry over from a previous CTC - and it may have overlaps with other project ideas for CTC5.; Read the others - how could they be linked? 
+This is a carry over from a previous CTC - and it may have overlaps with other project ideas for CTC5. 
+
+* Read the others - how could they be linked? 
 
 ## Situation
 
