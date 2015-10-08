@@ -11,6 +11,6 @@ Perhaps you have ideas and suggestions for other projects?  These could be for c
 * Data inspired poetry or prose
 * Contributing data sources to a broader creative community to work with 
 
-If you want to put your idea forward now [email it](mailto:ian@codethecity.org?subject=Project-Idea) to us and we'll add it here.
+**If you want to put your idea forward now [email it](mailto:ian@codethecity.org?subject=Project-Idea) to us and we'll add it here**.
 
 Alternatively, [come along on the 24th October](https://www.eventbrite.co.uk/e/codethecity-5-culture-tickets-18742322792?aff=es2), pitch it and form team to work on it! 
