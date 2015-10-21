@@ -10,5 +10,6 @@
  - [SPECTRA Light festival](https://github.com/CodeTheCity/codethecity-5-culture/wiki/SPECTRA-2016-Aberdeen-Light-Festival)
  - [Create New Culture](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Create-New-Culture)
  - [Create a virtual exhibition](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Create-a-virtual-exhibtion)
+ - [Make some noise!](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Make-some-noise)
 
 - [Schedule for the weekend](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Schedule)
