@@ -10,6 +10,7 @@ In addtion to the usual this time we will be having some fun tech kit for you to
 * [Leap Motion](https://www.leapmotion.com) controller
 * Google [Project Tango](https://www.google.com/atap/project-tango/) Tablet Dev Kit
 * Possibly a MIDI based Electronic Wind Instrument - think synth sax
+* MIDI keyboard
 * Some [Arduino](https://www.arduino.cc) odds and ends
 * A [RaspberryPi](http://www.raspberrypi.org)
 
