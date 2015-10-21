@@ -25,7 +25,7 @@
 ## Sunday 25 October 2015
 
 ### Morning
-- 08:30 Doors open, more coffee and pastries (Edinburgh from 09:00)
+- 08:30 Doors open, more coffee and pastries
 
 - 10:00 Lightening updates 
 
