@@ -8,5 +8,6 @@
  - [Jazz Musicians Database](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Jazz-Birthdays-Database)
  - [Space To Create](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Space-to-Create)
  - [SPECTRA Light festival](https://github.com/CodeTheCity/codethecity-5-culture/wiki/SPECTRA-2016-Aberdeen-Light-Festival)
+ - [Create New Culture](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Create-New-Culture)
 
 - [Schedule for the weekend](https://github.com/CodeTheCity/codethecity-5-culture/wiki/Schedule)
